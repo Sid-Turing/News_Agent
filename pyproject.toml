@@ -11,6 +11,8 @@ dependencies = [
     "langsmith[pytest]>=0.3.4",
     "langgraph-cli[inmem]",
     "tavily-python",
+    "fastapi>=0.135.2",
+    "uvicorn>=0.34.3",
 ]
 
 [project.optional-dependencies]
